@@ -22,7 +22,7 @@ while True:
         if len(tasks) == 0:
             print("No tasks found ")
         else:
-            print("\nYour Tasks:")
+            print(f"\nYour Tasks ({len(tasks)} total):")
             for i, task in enumerate(tasks, start=1):
                 print(f"{i}. {task}")
 
