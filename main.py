@@ -1,7 +1,7 @@
 tasks = []
 
 while True:
-    print("\n===== TASK MANAGER =====")
+    print("\n===== PERSONAL TASK MANAGER =====")
     print("1. Add a task")
     print("2. Display tasks")
     print("3. Search for a task")
